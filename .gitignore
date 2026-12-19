@@ -1,0 +1,26 @@
+# --- virtual env / python caches ---
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# --- OS / editor / tooling ---
+.DS_Store
+.idea/
+.pytest_cache/
+.ruff_cache/
+
+# --- data files ---
+chatgpt/
+data/
+presentation/
+tests/
+
+# docs
+PROJECT.md
+REPORT.md
+RESEARCH.md
+
+# experiment artifacts (keep only the trained policies needed by live_demo.py)
+results/*
+!results/models/
