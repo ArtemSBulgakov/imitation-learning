@@ -6,9 +6,9 @@ Vision-based imitation learning (BC, DART, DAgger) для квадрокопте
 
 ## Демонстрация
 
-Сравнение четырёх контроллеров на одном сценарии (сверху вниз, слева направо: эксперт, BC, DART, DAgger):
+Сравнение четырёх контроллеров на одном сценарии (слева направо, сверху вниз: эксперт, BC, DART, DAgger). Кликните по кадру, чтобы открыть видео:
 
-<video src="demo.mp4" controls muted loop autoplay width="100%"></video>
+[![Демонстрация](demo_poster.png)](demo.mp4)
 
 ## Установка и запуск
 
